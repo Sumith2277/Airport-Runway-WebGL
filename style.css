@@ -1,0 +1,10 @@
+body { margin: 0; overflow: hidden; font: 13px sans-serif; }
+canvas { display: block; }
+#panel {
+  position: fixed; top: 10px; left: 10px; width: 270px;
+  padding: 12px; border-radius: 8px;
+  background: rgba(8, 16, 30, 0.85); color: #fff;
+}
+#panel img { width: 30px; vertical-align: middle; margin-right: 6px; }
+button, select { margin: 4px 1px; cursor: pointer; }
+#info { line-height: 1.6; }
